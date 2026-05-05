@@ -1,0 +1,147 @@
+// Zed keymap
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+//
+// To see the default key bindings run `zed: open default keymap`
+// from the command palette.
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      // "shift shift": "file_finder::Toggle"
+    },
+  },
+  {
+    "context": "Editor && vim_mode == insert",
+    "bindings": {
+      // "j k": "vim::NormalBefore"
+    },
+  },
+  {
+    "context": "RatePredictionsModal > Editor",
+    "bindings": {
+      "cmd-shift-enter": null,
+    },
+  },
+  {
+    "context": "RatePredictionsModal",
+    "bindings": {
+      "cmd-shift-enter": null,
+    },
+  },
+  {
+    "context": "RatePredictionsModal > Editor",
+    "bindings": {
+      "cmd-shift-backspace": null,
+    },
+  },
+  {
+    "context": "RatePredictionsModal",
+    "bindings": {
+      "cmd-shift-backspace": null,
+    },
+  },
+  {
+    "context": "RatePredictionsModal",
+    "bindings": {
+      "shift-up": null,
+    },
+  },
+  {
+    "context": "RatePredictionsModal",
+    "bindings": {
+      "right": null,
+    },
+  },
+  {
+    "context": "RatePredictionsModal",
+    "bindings": {
+      "shift-down": null,
+    },
+  },
+  {
+    "context": "RatePredictionsModal > Editor",
+    "bindings": {
+      "escape": null,
+    },
+  },
+  {
+    "context": "KeymapEditor",
+    "unbind": {
+      "cmd-e": "zed::OpenKeymapFile"
+    }
+  },
+  {
+    "context": "Editor && mode == full",
+    "unbind": {
+      "cmd-e": "buffer_search::UseSelectionForFind"
+    }
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "cmd-b": "workspace::ToggleLeftDock"
+    }
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "alt-cmd-b": "workspace::ToggleRightDock"
+    }
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "cmd-b": "workspace::ToggleRightDock"
+    }
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "cmd-r": "workspace::ToggleRightDock"
+    }
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "cmd-e": "project_panel::ToggleFocus"
+    }
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "cmd-shift-e": "project_panel::ToggleFocus"
+    }
+  },
+  {
+    "context": "!AcpThread > Editor && mode == full",
+    "unbind": {
+      "cmd-shift-e": "pane::RevealInProjectPanel"
+    }
+  },
+  {
+    "context": "AgentPanel",
+    "bindings": {
+      "cmd-e": "project_panel::ToggleFocus"
+    }
+  },
+  {
+    "context": "AgentPanel",
+    "unbind": {
+      "cmd-shift-e": "project_panel::ToggleFocus"
+    }
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "cmd-r": "git_panel::ToggleFocus"
+    }
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "ctrl-shift-g": "git_panel::ToggleFocus"
+    }
+  }
+]
