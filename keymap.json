@@ -143,5 +143,22 @@
     "unbind": {
       "ctrl-shift-g": "git_panel::ToggleFocus"
     }
+  },
+  {
+    "bindings": {
+      "ctrl-cmd-=": "agent::OpenSkillCreator"
+    }
+  },
+  {
+    "context": "Editor && edit_prediction",
+    "bindings": {
+      "alt-l": "editor::AcceptEditPrediction"
+    }
+  },
+  {
+    "context": "Editor && edit_prediction",
+    "unbind": {
+      "alt-tab": "editor::AcceptEditPrediction"
+    }
   }
 ]

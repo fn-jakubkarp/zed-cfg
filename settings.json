@@ -7,12 +7,70 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
-  "languages": {
-    "CSS": {
-      "indent_guides": {
-        "background_coloring": "indent_aware"
-      }
+  "lsp": {
+    "vtsls": {
+      "settings": {
+        "typescript": {
+          "updateImportsOnFileMove": {
+            "enabled": "always"
+          }
+        },
+        "javascript": {
+          "updateImportsOnFileMove": {
+            "enabled": "always"
+          }
+        }
+      },
+      "enable_lsp_tasks": true
     }
+  },
+  "languages": {
+    "JavaScript": {
+      "format_on_save": "on",
+      "code_actions_on_format": {
+        "source.organizeImports.biome": true,
+      },
+      "formatter": {
+        "language_server": {
+          "name": "biome",
+        },
+      },
+    },
+    "TypeScript": {
+      "format_on_save": "on",
+      "code_actions_on_format": {
+        "source.organizeImports.biome": true,
+      },
+      "formatter": {
+        "language_server": {
+          "name": "biome",
+        },
+      },
+    },
+    "TSX": {
+      "format_on_save": "on",
+      "code_actions_on_format": {
+        "source.organizeImports.biome": true,
+      },
+      "formatter": {
+        "language_server": {
+          "name": "biome",
+        },
+      },
+    },
+    "CSS": {
+      // Tailwind v4 at-rules (@theme, @utility, @custom-variant) read as unknown
+      // at-rules to the stock CSS server. This one is the same language service
+      // with those rules taught to it.
+      "language_servers": [
+        "tailwindcss-intellisense-css",
+        "!vscode-css-language-server",
+        "...",
+      ],
+      "indent_guides": {
+        "background_coloring": "indent_aware",
+      },
+    },
   },
   "diagnostics": {
     "button": true,
@@ -50,6 +108,7 @@
     "quick_actions": true,
   },
   "edit_predictions": {
+    "mode": "subtle",
     "provider": "copilot",
   },
   "telemetry": {
@@ -92,6 +151,7 @@
     "dock": "right",
   },
   "agent": {
+    "sidebar_side": "right",
     "dock": null,
     "button": false,
     "favorite_models": [],
@@ -110,5 +170,5 @@
   "icon_theme": "Colored Zed Icons Theme Dark",
   "ui_font_size": 16,
   "buffer_font_size": 12.0,
-  "theme": "Vercel Dark",
+  "theme": "Vivid Void Horizon",
 }
